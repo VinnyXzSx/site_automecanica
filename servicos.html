@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços Mecânicos | Auto Mecânica do Vini</title>
+    <link rel="icon" type="image/x-icon" href="IMG/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!---======== SEO ====== -->
+    <meta name="description" content="Auto Mecânica em Alterosa MG. Serviços de mecânica automotiva, troca de óleo, freios, motor e diagnóstico com qualidade e confiança.">
+    <meta name="keywords" content="mecânica, oficina, carro, troca de óleo, freios, motor, Alterosa MG">
+    <meta name="author" content="Auto Mecânica do Vini">
+</head>
+<body>
+
+    <header>
+        <div class="logo"><i class="fas fa-wrench"></i> Auto Mecânica do vini</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="servicos.html" class="active">Serviços</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <section class="page-hero">
+        <h1>Nossos <span>Serviços</span></h1>
+        <p>Know-how e qualidade em cada detalhamento</p>
+    </section>
+
+    <section class="section">
+        <div class="services-grid">
+            <div class="card">
+                <i class="fas fa-oil-can"></i>
+                <h3>Troca de Óleo</h3>
+                <p>Utilizamos produtos de primeira linha para garantir a longevidade do motor do seu carro.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-car-battery"></i>
+                <h3>Elétrica</h3>
+                <p>Diagnóstico e reparo completo no sistema elétrico e bateria.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-cogs"></i>
+                <h3>Motor</h3>
+                <p>Revisão geral, regulagem e manutenção preventiva para seu motor.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-truck-pickup"></i>
+                <h3>Freios</h3>
+                <p>Troca de pastilhas, discos e fluido de freio com verificação completa.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-snowflake"></i>
+                <h3>Ar Condicionado</h3>
+                <p>Recarga de gás, limpeza do sistema e reparo de vazamentos.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-tachometer-alt"></i>
+                <h3>Injeção Eletrônica</h3>
+                <p>Diagnóstico computacional e limpeza de bicos injetores.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-car-side"></i>
+                <h3>Suspensão</h3>
+                <p>Troca de amortecedores, molas e verificação completa.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-tools"></i>
+                <h3>Alinhamento</h3>
+                <p>Alinhamento e balanceamento para maior segurança.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================== ORÇAMENTO ==========================-->
+    <section class="section" id="orcamento">
+        <h2 class="section-title">Solicitar <span>Orçamento</span></h2><br>
+        <p>Descreva o problema do seu carro e receba um atendimento rápido.</p><br><br>
+
+
+        <div class="contact-form">
+            <form id="formOrcamento">
+
+                <input type="text" id="nomeOrc" placeholder="Seu nome" required>
+
+                <input type="tel" id="telefoneOrc" placeholder="(00) 00000-0000" required>
+
+                <input type="text" id="carro" placeholder="Modelo do carro" required>
+
+                <select id="servico">
+                    <option value="">Tipo de serviço</option>
+                    <option>Troca de óleo</option>
+                    <option>Freios</option>
+                    <option>Motor</option>
+                    <option>Elétrica</option>
+                    <option>Suspensão</option>
+                    <option>Outro(s)</option>
+                </select>
+                <br>    
+                <textarea id="problema" placeholder="Descreva o problema"></textarea>
+
+                <button type="submit" class="btn">
+                    <i class="fab fa-whatsapp"></i> Solicitar Orçamento
+                </button>
+
+            </form>
+        </div>
+    </section>
+
+
+    </main>
+    <!--FOOTER-->
+     <footer>
+        <p>&copy; 2026 Automecânica do Vini. Todos os direitos reservados.</p>
+    </footer>
+    <script src="JS/script.js"></script>
+</html>

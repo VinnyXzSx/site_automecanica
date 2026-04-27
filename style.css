@@ -1,0 +1,394 @@
+/* ================= ESTRUTURA GLOBAL ================= */
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* =========================
+   RESET E CONFIGURAÇÕES GERAIS
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* =========================
+   HEADER / NAVBAR (TODAS PÁGINAS)
+========================= */
+header {
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 15px 5%;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff9800;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #ff9800;
+}
+
+/* =========================
+   HERO PRINCIPAL (INDEX)
+========================= */
+.hero {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("IMG/oleo.avif");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  text-align: center;
+  color: #fff;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  margin-bottom: 30px;
+  max-width: 600px;
+}
+
+.page-hero {
+  height: 40vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("IMG/oficina.avif");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  text-align: center;
+  color: #fff;
+}
+
+/* =========================
+   BOTÕES (GERAL)
+========================= */
+.btn {
+  padding: 12px 30px;
+  background: linear-gradient(45deg, #ff9800, #ff6a00);
+  color: #fff;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   SEÇÕES GERAIS (TODAS PÁGINAS)
+========================= */
+.section {
+  padding: 80px 10%;
+  margin-top: 60px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+.section-title span {
+  color: #ff9800;
+}
+
+/* =========================
+   CARDS / SERVIÇOS
+========================= */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+}
+
+/* =========================
+   PÁGINA SOBRE
+========================= */
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-text,
+.about-image {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+select {
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  width: 100%;
+}
+
+/* =========================
+   GALERIA (IMPORTANTE 🔥)
+========================= */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* CARD DA IMAGEM */
+.gallery-item {
+  position: relative;
+  height: 220px;
+  border-radius: 10px;
+  overflow: hidden;
+
+  background-size: cover;
+  background-position: center;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* ZOOM */
+.gallery-item:hover {
+  transform: scale(1.07);
+}
+
+/* CAMADA ESCURA */
+.gallery-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0);
+  transition: 0.3s;
+}
+
+/* ESCURECER */
+.gallery-item:hover::before {
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* TEXTO */
+.overlay {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 0.3s;
+}
+
+/* MOSTRAR TEXTO */
+.gallery-item:hover .overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================
+   IMAGENS DA GALERIA
+========================= */
+.oficina {
+  background-image: url(IMG/oficina.avif);
+}
+.oleo {
+  background-image: url(IMG/trocadeoleo.webp);
+}
+.motor {
+  background-image: url(IMG/motor.jpg);
+}
+.freios {
+  background-image: url(IMG/freios.jpg);
+}
+.eletrica {
+  background-image: url(IMG/eletrica.jpg);
+}
+.suspensao {
+  background-image: url(IMG/suspensao.jpg);
+}
+.pneus {
+  background-image: url(IMG/pneus.jpg);
+}
+.diagnostico {
+  background-image: url(IMG/diagnostico.jpg);
+}
+
+/* =========================
+   CONTATO
+========================= */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.contact-info,
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+/* =========================
+   MAPA
+========================= */
+.map-container {
+  width: 100%;
+  height: 300px;
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+}
+
+/* =========================
+   ESTATÍSTICAS (INDEX)
+========================= */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  padding: 80px 20px;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+.stat h2 {
+  font-size: 3rem;
+  color: #ff9800;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  background: #1a1a1a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* =========================
+   RESPONSIVIDADE (CELULAR)
+========================= */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .section {
+    padding: 60px 5%;
+  }
+}
